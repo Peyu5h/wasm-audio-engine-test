@@ -1,0 +1,8 @@
+[package]
+name = "wasm-audio-engine"
+version = "0.1.0"
+description = "Small example showcasing Rust running inside of an AudioWorklet."
+readme = "README.md"
+
+[lib]
+crate-type = ["cdylib"]
